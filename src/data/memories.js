@@ -11,6 +11,7 @@ export const memories = [
   { type: 'photo', src: '/memories/photo-06.jpeg', caption: 'matching vibes 🤍', note: 'every little moment counts.', alt: 'Us taking a second mirror selfie together' },
   { type: 'video', src: '/memories/video-03.mp4', poster: '/memories/photo-021.jpg', caption: 'just us being us', note: 'the little moments are everything.', alt: 'A video of our everyday moments' },
   { type: 'photo', src: '/memories/photo-021.jpg', caption: 'adventures together 🏔️', note: 'you made even the long walk feel short.', alt: 'Us together on our Kasol trip' },
+  { type: 'photo', src: '/memories/photo-07.jpeg', caption: 'us, always 🤍', note: 'I love every version of us together.', alt: 'A favorite selfie of us together' },
 ];
 
 // If public/memories/finale.mp4 exists, this section will appear automatically.

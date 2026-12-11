@@ -21,7 +21,7 @@ export const LETTER_LINES = [
 export const SORRY_STAGES = [
   {
     id: 'heart-cat',
-    title: 'I Am Sorry please ublock kar de',
+    title: 'I Am Sorry Please Unblock kar de',
     acceptText: 'Aww, okay',
     rejectText: 'Not Accepted',
   },
@@ -87,7 +87,7 @@ export const SORRY_STAGES = [
   },
   {
     id: 'shy-monkey',
-    title: 'You can\'t click "No" now, try clicking if you want',
+    title: 'Please Maaf kar de',
     acceptText: 'Fine! Forgiven',
     rejectText: 'No',
     isRunawayNo: true,
