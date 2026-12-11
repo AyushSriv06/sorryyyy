@@ -1,0 +1,95 @@
+export const LETTER_LINES = [
+  "I'm really sorry. I know I hurt",
+  "you, and I hate that I made",
+  "you sad. You mean so much to",
+  "me, and my days feel dull",
+  "when you're upset with me.",
+  "I know where I went wrong. Your",
+  "happiness matters more to me",
+  "than anything. I promise to",
+  "never repeat such mistake ever, and",
+  "make you smile more than",
+  "make you frown.",
+  "Please forgive me? I miss us",
+  "being us, and I'd do anything to",
+  "see you smile again, even bribe",
+  "you with that penguin or you fav lipstick.",
+  "",
+  "Forever yours bhondu"
+];
+
+export const SORRY_STAGES = [
+  {
+    id: 'heart-cat',
+    title: 'I Am Sorry please ublock kar de',
+    acceptText: 'Aww, okay',
+    rejectText: 'Not Accepted',
+  },
+  {
+    id: 'piglet',
+    title: 'Pleaseeeeee',
+    acceptText: 'Okay okay fine',
+    rejectText: 'No',
+  },
+  {
+    id: 'blanket-cat',
+    title: 'Are you sure?',
+    acceptText: 'Okay, forgiven',
+    rejectText: "Yes, i'm sure",
+  },
+  {
+    id: 'flower-cat',
+    title: 'Flowers for you',
+    acceptText: 'Aww, thankyou,\nforgiven',
+    rejectText: 'No',
+  },
+  {
+    id: 'cake-cat',
+    title: 'Okay Cake too...',
+    acceptText: 'Cake!! I forgive\nyou',
+    rejectText: 'Still not enough',
+  },
+  {
+    id: 'momo-cat',
+    title: 'Momos?',
+    acceptText: 'Okay!! fine',
+    rejectText: 'NO',
+  },
+  {
+    id: 'leaving-cat',
+    title: "Okay I'm leaving now, don't miss me",
+    acceptText: "Wait, don't go!\nForgiven",
+    rejectText: 'Okay, Byeee',
+  },
+  {
+    id: 'pleading-cat',
+    title: 'Pleaseeeeeeeeee...',
+    acceptText: 'Okay come back,\napology accepted',
+    rejectText: 'Still, No',
+  },
+  {
+    id: 'fight-bunny',
+    title: 'Wanna fight?',
+    acceptText: 'Fine fine,\nforgiven',
+    rejectText: 'Yes, why not',
+  },
+  {
+    id: 'sad-bunny',
+    title: "No, I can't fight you",
+    acceptText: "Aww, I can't either,\nforgiven",
+    rejectText: "Good because\nI'm still mad",
+  },
+  {
+    id: 'pray-cat',
+    title: "Please, I won't do it again",
+    acceptText: 'Okay, Accepted',
+    rejectText: 'NO NO NO',
+  },
+  {
+    id: 'shy-monkey',
+    title: 'You can\'t click "No" now, try clicking if you want',
+    acceptText: 'Fine! Forgiven',
+    rejectText: 'No',
+    isRunawayNo: true,
+  },
+];

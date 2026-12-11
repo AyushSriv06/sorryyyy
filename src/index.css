@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Patrick Hand', 'Quicksand', sans-serif;
+    color: #3d2c2e;
+  }
+}
+
+/* Exact pastel vertical striped wallpaper with tiny scattered stars from the video */
+.sorry-wallpaper {
+  background-color: #fcf7e3;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cpath d='M22 14l1.6 3.8 4 .4-3 2.7.9 3.9-3.5-2.1-3.5 2.1.9-3.9-3-2.7 4-.4z' fill='%238aa9db' opacity='0.65'/%3E%3Cpath d='M82 18l1.4 3.2 3.4.3-2.6 2.3.8 3.3-3-1.8-3 1.8.8-3.3-2.6-2.3 3.4-.3z' fill='%23e896a4' opacity='0.68'/%3E%3Cpath d='M52 54l1.4 3.2 3.4.3-2.6 2.3.8 3.3-3-1.8-3 1.8.8-3.3-2.6-2.3 3.4-.3z' fill='%23e5be5e' opacity='0.7'/%3E%3Cpath d='M110 62l1.4 3.2 3.4.3-2.6 2.3.8 3.3-3-1.8-3 1.8.8-3.3-2.6-2.3 3.4-.3z' fill='%238aa9db' opacity='0.62'/%3E%3Cpath d='M22 92l1.4 3.2 3.4.3-2.6 2.3.8 3.3-3-1.8-3 1.8.8-3.3-2.6-2.3 3.4-.3z' fill='%23e896a4' opacity='0.65'/%3E%3Cpath d='M82 98l1.6 3.6 3.8.4-2.9 2.5.9 3.7-3.4-2-3.4 2 .9-3.7-2.9-2.5 3.8-.4z' fill='%23e5be5e' opacity='0.68'/%3E%3Ccircle cx='52' cy='20' r='1.8' fill='%23e896a4' opacity='0.45'/%3E%3Ccircle cx='18' cy='56' r='1.8' fill='%23e5be5e' opacity='0.48'/%3E%3Ccircle cx='86' cy='58' r='1.8' fill='%238aa9db' opacity='0.45'/%3E%3Ccircle cx='54' cy='96' r='1.8' fill='%238aa9db' opacity='0.45'/%3E%3C/svg%3E"),
+    repeating-linear-gradient(
+      90deg,
+      #fcf7e3 0px,
+      #fcf7e3 44px,
+      #f6ebb5 44px,
+      #f6ebb5 88px
+    );
+  background-size: 120px 120px, 88px 100%;
+}
+
+/* Soft dusty pink paper texture */
+.pink-paper {
+  background-color: #eab3cc;
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 0),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, rgba(226, 152, 187, 0.12) 100%);
+  background-size: 18px 18px, 100% 100%;
+  box-shadow:
+    0 14px 36px rgba(92, 54, 72, 0.14),
+    0 3px 10px rgba(92, 54, 72, 0.08),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.35);
+}
+
+/* Semi-transparent cream masking tape */
+.washi-tape {
+  background: linear-gradient(
+    90deg,
+    rgba(240, 229, 204, 0.65) 0%,
+    rgba(246, 238, 217, 0.82) 50%,
+    rgba(235, 222, 195, 0.68) 100%
+  );
+  box-shadow: 0 1px 4px rgba(80, 60, 40, 0.12);
+  backdrop-filter: blur(1px);
+}
+
+/* Soft paper sticker shadow for character cutouts */
+.sticker-shadow {
+  filter: drop-shadow(0 6px 10px rgba(85, 45, 65, 0.18));
+}
+
+/* Custom subtle scrollbar for letter on tiny phones */
+.letter-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.letter-scroll::-webkit-scrollbar-thumb {
+  background: rgba(130, 80, 105, 0.25);
+  border-radius: 9999px;
+}
