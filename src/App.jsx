@@ -26,7 +26,7 @@ export default function App() {
   return (
     <div
       onClick={handleFirstInteract}
-      className="sorry-wallpaper relative min-h-screen w-full flex flex-col items-center justify-center overflow-hidden"
+      className={`sorry-wallpaper relative w-full flex flex-col items-center justify-center overflow-x-hidden ${phase === 'final' ? 'min-h-[100dvh] overflow-y-visible' : 'min-h-screen overflow-hidden'}`}
     >
       {/* Top-center circular sound toggle button (matching video) */}
       <button
@@ -40,7 +40,7 @@ export default function App() {
       </button>
 
       {/* Main Centered Stage */}
-      <main className="w-full flex-1 flex items-center justify-center pt-14 pb-6">
+      <main className={`w-full flex-1 ${phase === 'final' ? 'flex flex-col' : 'flex items-center justify-center pt-14 pb-6'}`}>
         <AnimatePresence mode="wait">
           {phase === 'letter' && (
             <LetterScene
